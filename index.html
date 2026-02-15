@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Kind of Designer Are You?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="start-screen" class="screen active">
+            <h1>What Kind of <span class="highlight">Designer</span> Are You?</h1>
+            <p class="subtitle">Answer 10 questions to discover your designer archetype</p>
+            <button id="start-btn" class="btn">Let's Find Out</button>
+        </div>
+
+        <div id="question-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <p class="question-count">Question <span id="current-q">1</span> of 10</p>
+            <h2 id="question-text"></h2>
+            <div id="options" class="options"></div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <p class="result-label">You are the</p>
+            <h1 id="result-title" class="result-title"></h1>
+            <div id="result-icon" class="result-icon"></div>
+            <p id="result-description" class="result-description"></p>
+            <div id="result-traits" class="result-traits"></div>
+            <button id="restart-btn" class="btn">Take It Again</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
